@@ -200,3 +200,14 @@ docs/                 新版页面截图
 ## 许可
 
 项目尚未添加开源许可证。
+
+## 部署到 AWS（Amplify + Lambda）
+
+前端 `public/` 托管在 AWS Amplify Hosting，API 跑在一个 Lambda（Function URL，无需 API Gateway）里，由 Amplify 的重写规则 `/api/<*>` 转发，前端代码无需改动。
+
+```bash
+# 需要已配置的 AWS CLI 凭证（aws login / aws configure）、python3、curl
+bash scripts/deploy-aws.sh
+```
+
+脚本可重复执行：创建/更新 IAM 角色 `whistle-api-role`、Lambda `whistle-api`（ap-northeast-1，Node 22，256MB，日志保留 7 天）、Amplify 应用 `whistle`（默认 ap-southeast-1，可用 `AMPLIFY_REGION` 覆盖），并上传 `public/`。默认仍使用 mock 数据源；要切换到真实数据源，请给 Lambda 设置环境变量 `SCORE_PROVIDER=upstream`。

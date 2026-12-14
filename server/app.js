@@ -125,7 +125,7 @@ export function createApp(options = {}) {
   const provider = options.provider || getProvider();
   const cache = createCache();
 
-  const server = http.createServer(async (req, res) => {
+  const handler = async (req, res) => {
     const requestUrl = new URL(req.url || '/', `http://${req.headers.host || 'localhost'}`);
 
     if (req.method !== 'GET') {
@@ -196,9 +196,11 @@ export function createApp(options = {}) {
         detail: process.env.NODE_ENV === 'development' ? error.message : undefined
       });
     }
-  });
+  };
 
-  return { server, cache, provider };
+  const server = http.createServer(handler);
+
+  return { server, handler, cache, provider };
 }
 
 export function startServer({ port = Number(process.env.PORT) || 3000, host = '0.0.0.0' } = {}) {
