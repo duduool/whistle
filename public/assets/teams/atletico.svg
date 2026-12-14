@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Atletico Madrid crest">
+  <defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff5865"/><stop offset="1" stop-color="#c51f3b"/></linearGradient></defs>
+  <path d="M13 8h38v13H13z" fill="url(#a)"/>
+  <path d="M16 21h32v27H16z" fill="#f4f4f4" stroke="#d8dce5"/>
+  <path d="M16 21h32v8H16zM16 37h32v11H16z" fill="#df2f47"/>
+  <path d="M20 8h24v7H20z" fill="#f0cb58"/>
+  <path d="M32 27v18M23 34h18" stroke="#1d3154" stroke-width="2"/>
+</svg>

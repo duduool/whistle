@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Barcelona crest">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f14c68"/><stop offset="1" stop-color="#7b1534"/></linearGradient></defs>
+  <path d="M13 9h38v22c0 15-9 21-19 25C22 52 13 46 13 31V9Z" fill="url(#b)" stroke="#ffc1cc" stroke-width="1.5"/>
+  <path d="M16 15h32v19H16z" fill="#e9c456"/>
+  <path d="M16 15h32v5H16z" fill="#184c9f"/>
+  <path d="M18 34h28" stroke="#184c9f" stroke-width="4"/>
+  <path d="M25 43h14v5H25z" fill="#f4d36f"/>
+  <circle cx="32" cy="40" r="5" fill="none" stroke="#f4d36f" stroke-width="2"/>
+</svg>
